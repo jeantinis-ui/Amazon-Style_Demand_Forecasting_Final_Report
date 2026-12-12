@@ -1,0 +1,7 @@
+# Tested in Google Colab: Python 3.13.16, Tesla T4 GPU
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+gluonts[torch]==0.17.0
+torch==2.14.1
